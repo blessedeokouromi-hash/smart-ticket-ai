@@ -1,6 +1,2472 @@
 {
-  "generatedAt": "2026-11-22T05:53:32.610465+00:00",
-  "date": "2026-11-22",
-  "total": 0,
-  "matches": []
+  "generatedAt": "2026-11-23T06:00:16.168961+00:00",
+  "date": "2026-11-23",
+  "total": 145,
+  "matches": [
+    {
+      "id": 1650243,
+      "date": "2026-11-23",
+      "time": "00:00",
+      "timestamp": 1795392000,
+      "home": "Gimnasia Y Tiro",
+      "away": "Tristan Suarez",
+      "country": "Argentina",
+      "league": "Primera Nacional",
+      "league_id": 129,
+      "status": "FT",
+      "isUpcoming": false,
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 1647131,
+      "date": "2026-11-23",
+      "time": "00:30",
+      "timestamp": 1795393800,
+      "home": "River Plate",
+      "away": "Britannia",
+      "country": "Aruba",
+      "league": "Division di Honor",
+      "league_id": 421,
+      "status": "FT",
+      "isUpcoming": false,
+      "score": {
+        "home": 0,
+        "away": 6
+      }
+    },
+    {
+      "id": 1648334,
+      "date": "2026-11-23",
+      "time": "00:30",
+      "timestamp": 1795393800,
+      "home": "Carlos A. Mannucci",
+      "away": "Deportiva Agropecuaria",
+      "country": "Peru",
+      "league": "Segunda División",
+      "league_id": 282,
+      "status": "FT",
+      "isUpcoming": false,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": 1649568,
+      "date": "2026-11-23",
+      "time": "01:00",
+      "timestamp": 1795395600,
+      "home": "Instituto Cordoba",
+      "away": "Huracan",
+      "country": "Argentina",
+      "league": "Liga Profesional Argentina",
+      "league_id": 128,
+      "status": "FT",
+      "isUpcoming": false,
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": 1650841,
+      "date": "2026-11-23",
+      "time": "01:00",
+      "timestamp": 1795395600,
+      "home": "Diriangén",
+      "away": "Managua",
+      "country": "Nicaragua",
+      "league": "Primera Division",
+      "league_id": 396,
+      "status": "FT",
+      "isUpcoming": false,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": 1551046,
+      "date": "2026-11-23",
+      "time": "01:10",
+      "timestamp": 1795396200,
+      "home": "Club Queretaro",
+      "away": "Necaxa",
+      "country": "Mexico",
+      "league": "Liga MX",
+      "league_id": 262,
+      "status": "FT",
+      "isUpcoming": false,
+      "score": {
+        "home": 2,
+        "away": 2
+      }
+    },
+    {
+      "id": 1559712,
+      "date": "2026-11-23",
+      "time": "01:10",
+      "timestamp": 1795396200,
+      "home": "Marquense",
+      "away": "Aurora",
+      "country": "Guatemala",
+      "league": "Liga Nacional",
+      "league_id": 339,
+      "status": "FT",
+      "isUpcoming": false,
+      "score": {
+        "home": 2,
+        "away": 1
+      }
+    },
+    {
+      "id": 1642320,
+      "date": "2026-11-23",
+      "time": "01:30",
+      "timestamp": 1795397400,
+      "home": "Juticalpa",
+      "away": "Olancho",
+      "country": "Honduras",
+      "league": "Liga Nacional",
+      "league_id": 234,
+      "status": "FT",
+      "isUpcoming": false,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 1651120,
+      "date": "2026-11-23",
+      "time": "01:30",
+      "timestamp": 1795397400,
+      "home": "Vancouver Whitecaps",
+      "away": "Real Salt Lake",
+      "country": "USA",
+      "league": "Major League Soccer",
+      "league_id": 253,
+      "status": "FT",
+      "isUpcoming": false,
+      "score": {
+        "home": 2,
+        "away": 0
+      }
+    },
+    {
+      "id": 1560985,
+      "date": "2026-11-23",
+      "time": "04:00",
+      "timestamp": 1795406400,
+      "home": "Albirex Niigata W",
+      "away": "Sanfrecce Hiroshima W",
+      "country": "Japan",
+      "league": "WE League",
+      "league_id": 854,
+      "status": "FT",
+      "isUpcoming": false,
+      "score": {
+        "home": 0,
+        "away": 1
+      }
+    },
+    {
+      "id": 1560988,
+      "date": "2026-11-23",
+      "time": "04:00",
+      "timestamp": 1795406400,
+      "home": "Nojima Stella W",
+      "away": "Omiya Ardija Ventus W",
+      "country": "Japan",
+      "league": "WE League",
+      "league_id": 854,
+      "status": "FT",
+      "isUpcoming": false,
+      "score": {
+        "home": 1,
+        "away": 1
+      }
+    },
+    {
+      "id": 1560989,
+      "date": "2026-11-23",
+      "time": "05:00",
+      "timestamp": 1795410000,
+      "home": "Parceiro Nagano W",
+      "away": "Urawa Reds W",
+      "country": "Japan",
+      "league": "WE League",
+      "league_id": 854,
+      "status": "HT",
+      "isUpcoming": false,
+      "score": {
+        "home": 0,
+        "away": 0
+      }
+    },
+    {
+      "id": 1560986,
+      "date": "2026-11-23",
+      "time": "06:00",
+      "timestamp": 1795413600,
+      "home": "Tokyo Verdy Beleza W",
+      "away": "INAC Kobe Leonessa W",
+      "country": "Japan",
+      "league": "WE League",
+      "league_id": 854,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1634862,
+      "date": "2026-11-23",
+      "time": "09:00",
+      "timestamp": 1795424400,
+      "home": "Yangon Royals",
+      "away": "Hantharwady United",
+      "country": "Myanmar",
+      "league": "National League",
+      "league_id": 588,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1634863,
+      "date": "2026-11-23",
+      "time": "09:30",
+      "timestamp": 1795426200,
+      "home": "GFA",
+      "away": "Ayeyawady United",
+      "country": "Myanmar",
+      "league": "National League",
+      "league_id": 588,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1646789,
+      "date": "2026-11-23",
+      "time": "10:00",
+      "timestamp": 1795428000,
+      "home": "Talanta",
+      "away": "Kibera Soccer",
+      "country": "Kenya",
+      "league": "Super League",
+      "league_id": 277,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1605126,
+      "date": "2026-11-23",
+      "time": "10:30",
+      "timestamp": 1795429800,
+      "home": "Pyunik II",
+      "away": "BKMA II",
+      "country": "Armenia",
+      "league": "First League",
+      "league_id": 343,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1527752,
+      "date": "2026-11-23",
+      "time": "11:00",
+      "timestamp": 1795431600,
+      "home": "Barki Tajik",
+      "away": "Istiqlol",
+      "country": "Tajikistan",
+      "league": "Vysshaya Liga",
+      "league_id": 571,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1565529,
+      "date": "2026-11-23",
+      "time": "11:00",
+      "timestamp": 1795431600,
+      "home": "Chornomorets",
+      "away": "Epitsentr Dunayivtsi",
+      "country": "Ukraine",
+      "league": "Premier League",
+      "league_id": 333,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1565535,
+      "date": "2026-11-23",
+      "time": "11:00",
+      "timestamp": 1795431600,
+      "home": "LNZ Cherkasy",
+      "away": "Polessya",
+      "country": "Ukraine",
+      "league": "Premier League",
+      "league_id": 333,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1629483,
+      "date": "2026-11-23",
+      "time": "11:00",
+      "timestamp": 1795431600,
+      "home": "İstanbul Başakşehir U19",
+      "away": "Corum U19",
+      "country": "Turkey",
+      "league": "U19 league",
+      "league_id": 1240,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1644917,
+      "date": "2026-11-23",
+      "time": "11:00",
+      "timestamp": 1795431600,
+      "home": "Simba",
+      "away": "Don Bosco",
+      "country": "Congo-DR",
+      "league": "Ligue 1",
+      "league_id": 424,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1647893,
+      "date": "2026-11-23",
+      "time": "11:00",
+      "timestamp": 1795431600,
+      "home": "Mes Kerman",
+      "away": "Be'sat Kermanshah",
+      "country": "Iran",
+      "league": "Azadegan League",
+      "league_id": 291,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1647894,
+      "date": "2026-11-23",
+      "time": "11:30",
+      "timestamp": 1795433400,
+      "home": "Mes Soongoun",
+      "away": "Ario Eslamshahr",
+      "country": "Iran",
+      "league": "Azadegan League",
+      "league_id": 291,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1647895,
+      "date": "2026-11-23",
+      "time": "11:30",
+      "timestamp": 1795433400,
+      "home": "Saipa",
+      "away": "Naft Bandar Abbas",
+      "country": "Iran",
+      "league": "Azadegan League",
+      "league_id": 291,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1551492,
+      "date": "2026-11-23",
+      "time": "12:00",
+      "timestamp": 1795435200,
+      "home": "Shkendija",
+      "away": "Sileks",
+      "country": "Macedonia",
+      "league": "First League",
+      "league_id": 371,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1626928,
+      "date": "2026-11-23",
+      "time": "12:00",
+      "timestamp": 1795435200,
+      "home": "Cherno more II",
+      "away": "Fratria II",
+      "country": "Bulgaria",
+      "league": "Third League - Northeast",
+      "league_id": 175,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1646781,
+      "date": "2026-11-23",
+      "time": "12:00",
+      "timestamp": 1795435200,
+      "home": "Kabati Youth FC",
+      "away": "Kisumu All Stars",
+      "country": "Kenya",
+      "league": "Super League",
+      "league_id": 277,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1646785,
+      "date": "2026-11-23",
+      "time": "12:00",
+      "timestamp": 1795435200,
+      "home": "Gucha Stars",
+      "away": "Sofapaka",
+      "country": "Kenya",
+      "league": "Super League",
+      "league_id": 277,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1646787,
+      "date": "2026-11-23",
+      "time": "12:00",
+      "timestamp": 1795435200,
+      "home": "Kibera Black Stars",
+      "away": "Naivas",
+      "country": "Kenya",
+      "league": "Super League",
+      "league_id": 277,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1646788,
+      "date": "2026-11-23",
+      "time": "12:00",
+      "timestamp": 1795435200,
+      "home": "Nzoia Sugar",
+      "away": "Mfalme",
+      "country": "Kenya",
+      "league": "Super League",
+      "league_id": 277,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1546178,
+      "date": "2026-11-23",
+      "time": "12:30",
+      "timestamp": 1795437000,
+      "home": "Spain U17",
+      "away": "Fiji U17",
+      "country": "World",
+      "league": "World Cup - U17",
+      "league_id": 587,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1546179,
+      "date": "2026-11-23",
+      "time": "12:30",
+      "timestamp": 1795437000,
+      "home": "Tajikistan U17",
+      "away": "Croatia U17",
+      "country": "World",
+      "league": "World Cup - U17",
+      "league_id": 587,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1571629,
+      "date": "2026-11-23",
+      "time": "12:30",
+      "timestamp": 1795437000,
+      "home": "CSKA Sofia II",
+      "away": "Beroe",
+      "country": "Bulgaria",
+      "league": "Second League",
+      "league_id": 173,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1628386,
+      "date": "2026-11-23",
+      "time": "12:30",
+      "timestamp": 1795437000,
+      "home": "Besëlidhja Lezhë",
+      "away": "Iliria Fushë-Krujë",
+      "country": "Albania",
+      "league": "1st Division",
+      "league_id": 311,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1628389,
+      "date": "2026-11-23",
+      "time": "12:30",
+      "timestamp": 1795437000,
+      "home": "Kastrioti Krujë",
+      "away": "Besa Kavajë",
+      "country": "Albania",
+      "league": "1st Division",
+      "league_id": 311,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1638917,
+      "date": "2026-11-23",
+      "time": "12:30",
+      "timestamp": 1795437000,
+      "home": "Lokomotiv Mezdra",
+      "away": "Etar VT II",
+      "country": "Bulgaria",
+      "league": "Third League - Northwest",
+      "league_id": 176,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1646780,
+      "date": "2026-11-23",
+      "time": "12:30",
+      "timestamp": 1795437000,
+      "home": "BB FC",
+      "away": "Spitfire FC",
+      "country": "Kenya",
+      "league": "Super League",
+      "league_id": 277,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1642132,
+      "date": "2026-11-23",
+      "time": "12:40",
+      "timestamp": 1795437600,
+      "home": "Saham",
+      "away": "Oman Club",
+      "country": "Oman",
+      "league": "Professional League",
+      "league_id": 406,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1636995,
+      "date": "2026-11-23",
+      "time": "12:45",
+      "timestamp": 1795437900,
+      "home": "Pyrgos 1968",
+      "away": "Marko",
+      "country": "Greece",
+      "league": "Super League 2",
+      "league_id": 494,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1546182,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "Uzbekistan U17",
+      "away": "Jamaica U17",
+      "country": "World",
+      "league": "World Cup - U17",
+      "league_id": 587,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1559009,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "Bistrica",
+      "away": "Krka",
+      "country": "Slovenia",
+      "league": "2. SNL",
+      "league_id": 374,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1619196,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "Barnsley U21",
+      "away": "Bolton Wanderers Res.",
+      "country": "England",
+      "league": "Professional Development League",
+      "league_id": 703,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1636994,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "PAOK II",
+      "away": "Niki Volos",
+      "country": "Greece",
+      "league": "Super League 2",
+      "league_id": 494,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1644918,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "Lubumbashi Sport",
+      "away": "Butras",
+      "country": "Congo-DR",
+      "league": "Ligue 1",
+      "league_id": 424,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1644919,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "CS Manika",
+      "away": "Saint Eloi Lupopo",
+      "country": "Congo-DR",
+      "league": "Ligue 1",
+      "league_id": 424,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1644920,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "Sanga Balende",
+      "away": "Malole",
+      "country": "Congo-DR",
+      "league": "Ligue 1",
+      "league_id": 424,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1644921,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "Tanganyika",
+      "away": "TP Mazembe",
+      "country": "Congo-DR",
+      "league": "Ligue 1",
+      "league_id": 424,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1646633,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "Real Kashmir",
+      "away": "Dempo",
+      "country": "India",
+      "league": "I-League",
+      "league_id": 324,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1647896,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "Novin Ahvaz",
+      "away": "Mes Rafsanjan",
+      "country": "Iran",
+      "league": "Azadegan League",
+      "league_id": 291,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649275,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "Al-Akhdar",
+      "away": "Al Afriqi Derna SC",
+      "country": "Libya",
+      "league": "Premier League",
+      "league_id": 584,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1650849,
+      "date": "2026-11-23",
+      "time": "13:00",
+      "timestamp": 1795438800,
+      "home": "Manzini Sea Birds",
+      "away": "Green Mamba",
+      "country": "Eswatini",
+      "league": "Premier League",
+      "league_id": 847,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1546176,
+      "date": "2026-11-23",
+      "time": "13:30",
+      "timestamp": 1795440600,
+      "home": "Senegal U17",
+      "away": "Cuba U17",
+      "country": "World",
+      "league": "World Cup - U17",
+      "league_id": 587,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649973,
+      "date": "2026-11-23",
+      "time": "13:30",
+      "timestamp": 1795440600,
+      "home": "AS Agareb",
+      "away": "Sfax Railways",
+      "country": "Tunisia",
+      "league": "Ligue 2",
+      "league_id": 828,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649974,
+      "date": "2026-11-23",
+      "time": "13:30",
+      "timestamp": 1795440600,
+      "home": "Bouchamma",
+      "away": "Olympique du Kef",
+      "country": "Tunisia",
+      "league": "Ligue 2",
+      "league_id": 828,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649975,
+      "date": "2026-11-23",
+      "time": "13:30",
+      "timestamp": 1795440600,
+      "home": "BS Bouhajla",
+      "away": "M'saken",
+      "country": "Tunisia",
+      "league": "Ligue 2",
+      "league_id": 828,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649976,
+      "date": "2026-11-23",
+      "time": "13:30",
+      "timestamp": 1795440600,
+      "home": "EM Mahdia",
+      "away": "CS Chebba",
+      "country": "Tunisia",
+      "league": "Ligue 2",
+      "league_id": 828,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649977,
+      "date": "2026-11-23",
+      "time": "13:30",
+      "timestamp": 1795440600,
+      "home": "Kerkennah",
+      "away": "AS Gabes",
+      "country": "Tunisia",
+      "league": "Ligue 2",
+      "league_id": 828,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649978,
+      "date": "2026-11-23",
+      "time": "13:30",
+      "timestamp": 1795440600,
+      "home": "Sporting Ben Arous",
+      "away": "Béni-Khalled",
+      "country": "Tunisia",
+      "league": "Ligue 2",
+      "league_id": 828,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649979,
+      "date": "2026-11-23",
+      "time": "13:30",
+      "timestamp": 1795440600,
+      "home": "Stade Soussien",
+      "away": "AS Soliman",
+      "country": "Tunisia",
+      "league": "Ligue 2",
+      "league_id": 828,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649980,
+      "date": "2026-11-23",
+      "time": "13:30",
+      "timestamp": 1795440600,
+      "home": "US Tataouine",
+      "away": "Mégrine",
+      "country": "Tunisia",
+      "league": "Ligue 2",
+      "league_id": 828,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1629975,
+      "date": "2026-11-23",
+      "time": "13:45",
+      "timestamp": 1795441500,
+      "home": "Neftchi",
+      "away": "Al-Hilal Saudi FC",
+      "country": "World",
+      "league": "AFC Champions League Elite",
+      "league_id": 17,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1647897,
+      "date": "2026-11-23",
+      "time": "13:45",
+      "timestamp": 1795441500,
+      "home": "Shenavarsazi Qeshm",
+      "away": "Naft Gachsaran",
+      "country": "Iran",
+      "league": "Azadegan League",
+      "league_id": 291,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1569434,
+      "date": "2026-11-23",
+      "time": "14:00",
+      "timestamp": 1795442400,
+      "home": "Albinoleffe U20",
+      "away": "Genoa U20",
+      "country": "Italy",
+      "league": "Campionato Primavera - 1",
+      "league_id": 705,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1577585,
+      "date": "2026-11-23",
+      "time": "14:00",
+      "timestamp": 1795442400,
+      "home": "Chelyabinsk",
+      "away": "Leningradets",
+      "country": "Russia",
+      "league": "First League",
+      "league_id": 236,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1546170,
+      "date": "2026-11-23",
+      "time": "14:30",
+      "timestamp": 1795444200,
+      "home": "Italy U17",
+      "away": "Côte d'Ivoire U17",
+      "country": "World",
+      "league": "World Cup - U17",
+      "league_id": 587,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1604064,
+      "date": "2026-11-23",
+      "time": "14:30",
+      "timestamp": 1795444200,
+      "home": "Al Jeel",
+      "away": "Al Saqer",
+      "country": "Saudi-Arabia",
+      "league": "Division 1",
+      "league_id": 308,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1546174,
+      "date": "2026-11-23",
+      "time": "15:00",
+      "timestamp": 1795446000,
+      "home": "Morocco U17",
+      "away": "China PR U17",
+      "country": "World",
+      "league": "World Cup - U17",
+      "league_id": 587,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1593359,
+      "date": "2026-11-23",
+      "time": "15:00",
+      "timestamp": 1795446000,
+      "home": "Asteras Tripolis",
+      "away": "Aris Thessalonikis",
+      "country": "Greece",
+      "league": "Super League 1",
+      "league_id": 197,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1598743,
+      "date": "2026-11-23",
+      "time": "15:00",
+      "timestamp": 1795446000,
+      "home": "Sporting Braga U23",
+      "away": "Leixões U23",
+      "country": "Portugal",
+      "league": "Liga Revelação U23",
+      "league_id": 701,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1602561,
+      "date": "2026-11-23",
+      "time": "15:00",
+      "timestamp": 1795446000,
+      "home": "CSA Steaua Bucureşti",
+      "away": "Chindia Targoviste",
+      "country": "Romania",
+      "league": "Liga II",
+      "league_id": 284,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1612279,
+      "date": "2026-11-23",
+      "time": "15:00",
+      "timestamp": 1795446000,
+      "home": "El Gouna FC",
+      "away": "Zamalek SC",
+      "country": "Egypt",
+      "league": "Premier League",
+      "league_id": 233,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1612284,
+      "date": "2026-11-23",
+      "time": "15:00",
+      "timestamp": 1795446000,
+      "home": "Wadi Degla",
+      "away": "Al Ittihad",
+      "country": "Egypt",
+      "league": "Premier League",
+      "league_id": 233,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1628388,
+      "date": "2026-11-23",
+      "time": "15:00",
+      "timestamp": 1795446000,
+      "home": "Flamurtari",
+      "away": "Bylis",
+      "country": "Albania",
+      "league": "1st Division",
+      "league_id": 311,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1642133,
+      "date": "2026-11-23",
+      "time": "15:00",
+      "timestamp": 1795446000,
+      "home": "Bahla",
+      "away": "Smail",
+      "country": "Oman",
+      "league": "Professional League",
+      "league_id": 406,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649276,
+      "date": "2026-11-23",
+      "time": "15:00",
+      "timestamp": 1795446000,
+      "home": "Alittihad Misurata",
+      "away": "Asswehly",
+      "country": "Libya",
+      "league": "Premier League",
+      "league_id": 584,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1604065,
+      "date": "2026-11-23",
+      "time": "15:15",
+      "timestamp": 1795446900,
+      "home": "Jeddah Club",
+      "away": "Damac",
+      "country": "Saudi-Arabia",
+      "league": "Division 1",
+      "league_id": 308,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1546172,
+      "date": "2026-11-23",
+      "time": "15:30",
+      "timestamp": 1795447800,
+      "home": "Mali U17",
+      "away": "Belgium U17",
+      "country": "World",
+      "league": "World Cup - U17",
+      "league_id": 587,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1546184,
+      "date": "2026-11-23",
+      "time": "15:30",
+      "timestamp": 1795447800,
+      "home": "Vietnam U17",
+      "away": "New Zealand U17",
+      "country": "World",
+      "league": "World Cup - U17",
+      "league_id": 587,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1551148,
+      "date": "2026-11-23",
+      "time": "16:00",
+      "timestamp": 1795449600,
+      "home": "Ludogorets",
+      "away": "Dunav Ruse",
+      "country": "Bulgaria",
+      "league": "First League",
+      "league_id": 172,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1569442,
+      "date": "2026-11-23",
+      "time": "16:00",
+      "timestamp": 1795449600,
+      "home": "Torino U20",
+      "away": "Bologna U20",
+      "country": "Italy",
+      "league": "Campionato Primavera - 1",
+      "league_id": 705,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1629976,
+      "date": "2026-11-23",
+      "time": "16:00",
+      "timestamp": 1795449600,
+      "home": "Al Ain",
+      "away": "Esteghlal FC",
+      "country": "World",
+      "league": "AFC Champions League Elite",
+      "league_id": 17,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1629977,
+      "date": "2026-11-23",
+      "time": "16:00",
+      "timestamp": 1795449600,
+      "home": "Al Shamal",
+      "away": "Al-Ahli Jeddah",
+      "country": "World",
+      "league": "AFC Champions League Elite",
+      "league_id": 17,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1629978,
+      "date": "2026-11-23",
+      "time": "16:00",
+      "timestamp": 1795449600,
+      "home": "Tractor Sazi",
+      "away": "Al-Wasl FC",
+      "country": "World",
+      "league": "AFC Champions League Elite",
+      "league_id": 17,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1558044,
+      "date": "2026-11-23",
+      "time": "16:30",
+      "timestamp": 1795451400,
+      "home": "Koper",
+      "away": "Aluminij",
+      "country": "Slovenia",
+      "league": "1. SNL",
+      "league_id": 373,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649277,
+      "date": "2026-11-23",
+      "time": "16:30",
+      "timestamp": 1795451400,
+      "home": "Military Union SC",
+      "away": "Khaleej Sart",
+      "country": "Libya",
+      "league": "Premier League",
+      "league_id": 584,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1611419,
+      "date": "2026-11-23",
+      "time": "16:45",
+      "timestamp": 1795452300,
+      "home": "Ben Aknoun",
+      "away": "USM Alger",
+      "country": "Algeria",
+      "league": "Ligue 1",
+      "league_id": 186,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1611421,
+      "date": "2026-11-23",
+      "time": "16:45",
+      "timestamp": 1795452300,
+      "home": "CR Belouizdad",
+      "away": "Olympique Akbou",
+      "country": "Algeria",
+      "league": "Ligue 1",
+      "league_id": 186,
+      "status": "PST",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1548566,
+      "date": "2026-11-23",
+      "time": "17:00",
+      "timestamp": 1795453200,
+      "home": "NK Slaven Belupo",
+      "away": "NK Osijek",
+      "country": "Croatia",
+      "league": "HNL",
+      "league_id": 210,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1558279,
+      "date": "2026-11-23",
+      "time": "17:00",
+      "timestamp": 1795453200,
+      "home": "Podbeskidzie",
+      "away": "Nieciecza",
+      "country": "Poland",
+      "league": "I Liga",
+      "league_id": 107,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1584467,
+      "date": "2026-11-23",
+      "time": "17:00",
+      "timestamp": 1795453200,
+      "home": "Başakşehir",
+      "away": "Çorum FK",
+      "country": "Turkey",
+      "league": "Süper Lig",
+      "league_id": 203,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1585830,
+      "date": "2026-11-23",
+      "time": "17:00",
+      "timestamp": 1795453200,
+      "home": "Bodrum FK",
+      "away": "Vanspor FK",
+      "country": "Turkey",
+      "league": "1. Lig",
+      "league_id": 204,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1593177,
+      "date": "2026-11-23",
+      "time": "17:00",
+      "timestamp": 1795453200,
+      "home": "Bayern Munich W",
+      "away": "1899 Hoffenheim W",
+      "country": "Germany",
+      "league": "Frauen Bundesliga",
+      "league_id": 82,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1603609,
+      "date": "2026-11-23",
+      "time": "17:00",
+      "timestamp": 1795453200,
+      "home": "Krasava Ypsonas",
+      "away": "Anorthosis",
+      "country": "Cyprus",
+      "league": "1. Division",
+      "league_id": 318,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1640793,
+      "date": "2026-11-23",
+      "time": "17:00",
+      "timestamp": 1795453200,
+      "home": "AC Douane",
+      "away": "CR Belouizdad",
+      "country": "World",
+      "league": "CAF Confederation Cup",
+      "league_id": 20,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649278,
+      "date": "2026-11-23",
+      "time": "17:00",
+      "timestamp": 1795453200,
+      "home": "Al-Ittihad",
+      "away": "Al-Madina",
+      "country": "Libya",
+      "league": "Premier League",
+      "league_id": 584,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1494341,
+      "date": "2026-11-23",
+      "time": "18:00",
+      "timestamp": 1795456800,
+      "home": "Hammarby FF",
+      "away": "IFK Goteborg",
+      "country": "Sweden",
+      "league": "Allsvenskan",
+      "league_id": 113,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1494343,
+      "date": "2026-11-23",
+      "time": "18:00",
+      "timestamp": 1795456800,
+      "home": "Orgryte IS",
+      "away": "Kalmar FF",
+      "country": "Sweden",
+      "league": "Allsvenskan",
+      "league_id": 113,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1549059,
+      "date": "2026-11-23",
+      "time": "18:00",
+      "timestamp": 1795456800,
+      "home": "Brondby",
+      "away": "FC Midtjylland",
+      "country": "Denmark",
+      "league": "Superliga",
+      "league_id": 119,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1553233,
+      "date": "2026-11-23",
+      "time": "18:00",
+      "timestamp": 1795456800,
+      "home": "Wieczysta Kraków",
+      "away": "Motor Lublin",
+      "country": "Poland",
+      "league": "Ekstraklasa",
+      "league_id": 106,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1565309,
+      "date": "2026-11-23",
+      "time": "18:00",
+      "timestamp": 1795456800,
+      "home": "Sepsi OSK Sfantu Gheorghe",
+      "away": "Rapid",
+      "country": "Romania",
+      "league": "Liga I",
+      "league_id": 283,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1574653,
+      "date": "2026-11-23",
+      "time": "18:00",
+      "timestamp": 1795456800,
+      "home": "Austria Wien W",
+      "away": "First Vienna W",
+      "country": "Austria",
+      "league": "Frauenliga",
+      "league_id": 484,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1611390,
+      "date": "2026-11-23",
+      "time": "18:00",
+      "timestamp": 1795456800,
+      "home": "JS Kabylie",
+      "away": "MC Alger",
+      "country": "Algeria",
+      "league": "Ligue 1",
+      "league_id": 186,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1612280,
+      "date": "2026-11-23",
+      "time": "18:00",
+      "timestamp": 1795456800,
+      "home": "Al Ahly",
+      "away": "Pyramids FC",
+      "country": "Egypt",
+      "league": "Premier League",
+      "league_id": 233,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1629979,
+      "date": "2026-11-23",
+      "time": "18:15",
+      "timestamp": 1795457700,
+      "home": "Al-Ittihad FC",
+      "away": "Pakhtakor",
+      "country": "World",
+      "league": "AFC Champions League Elite",
+      "league_id": 17,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1629980,
+      "date": "2026-11-23",
+      "time": "18:15",
+      "timestamp": 1795457700,
+      "home": "Al Quwa Al Jawiya",
+      "away": "Al-Gharafa",
+      "country": "World",
+      "league": "AFC Champions League Elite",
+      "league_id": 17,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1571896,
+      "date": "2026-11-23",
+      "time": "18:30",
+      "timestamp": 1795458600,
+      "home": "Diosgyori VTK",
+      "away": "Karcag SE",
+      "country": "Hungary",
+      "league": "NB II",
+      "league_id": 272,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1650568,
+      "date": "2026-11-23",
+      "time": "18:30",
+      "timestamp": 1795458600,
+      "home": "Sportivo Barracas",
+      "away": "Berazategui",
+      "country": "Argentina",
+      "league": "Primera C",
+      "league_id": 132,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1551875,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "Vitesse",
+      "away": "De Graafschap",
+      "country": "Netherlands",
+      "league": "Eerste Divisie",
+      "league_id": 89,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1551885,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "Jong Ajax",
+      "away": "Jong AZ",
+      "country": "Netherlands",
+      "league": "Eerste Divisie",
+      "league_id": 89,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1551886,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "Jong PSV U21",
+      "away": "Jong Utrecht",
+      "country": "Netherlands",
+      "league": "Eerste Divisie",
+      "league_id": 89,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1573653,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "Espanyol W",
+      "away": "Valencia W",
+      "country": "Spain",
+      "league": "Primera División Femenina",
+      "league_id": 142,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1610892,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "Sporting Braga W",
+      "away": "SL Benfica W",
+      "country": "Portugal",
+      "league": "1a Divisão - Women",
+      "league_id": 948,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1627073,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "Newcastle United U21",
+      "away": "Nottingham Forest U21",
+      "country": "England",
+      "league": "Premier League Cup",
+      "league_id": 871,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1627128,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "AFC Bournemouth U21",
+      "away": "Leicester City U21",
+      "country": "England",
+      "league": "Premier League Cup",
+      "league_id": 871,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1627129,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "Brighton U21",
+      "away": "West Ham United U21",
+      "country": "England",
+      "league": "Premier League Cup",
+      "league_id": 871,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1627130,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "Reading U21",
+      "away": "Exeter U21",
+      "country": "England",
+      "league": "Premier League Cup",
+      "league_id": 871,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1627131,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "Wolves U21",
+      "away": "Preston North End U21",
+      "country": "England",
+      "league": "Premier League Cup",
+      "league_id": 871,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1627167,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "Birmingham City U21",
+      "away": "Gillingham FC U21",
+      "country": "England",
+      "league": "Premier League Cup",
+      "league_id": 871,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1645548,
+      "date": "2026-11-23",
+      "time": "19:00",
+      "timestamp": 1795460400,
+      "home": "Real Oruro",
+      "away": "Guabirá",
+      "country": "Bolivia",
+      "league": "Primera División",
+      "league_id": 344,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1570029,
+      "date": "2026-11-23",
+      "time": "19:30",
+      "timestamp": 1795462200,
+      "home": "AD Ceuta FC",
+      "away": "Almeria",
+      "country": "Spain",
+      "league": "Segunda División",
+      "league_id": 141,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1608753,
+      "date": "2026-11-23",
+      "time": "19:30",
+      "timestamp": 1795462200,
+      "home": "Grosseto",
+      "away": "Guidonia Montecelio 1937",
+      "country": "Italy",
+      "league": "Serie C - Girone B",
+      "league_id": 942,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1650506,
+      "date": "2026-11-23",
+      "time": "19:30",
+      "timestamp": 1795462200,
+      "home": "Juventud",
+      "away": "Defensor Sporting",
+      "country": "Uruguay",
+      "league": "Primera División",
+      "league_id": 268,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1550203,
+      "date": "2026-11-23",
+      "time": "19:45",
+      "timestamp": 1795463100,
+      "home": "Monza",
+      "away": "Fiorentina",
+      "country": "Italy",
+      "league": "Serie A",
+      "league_id": 135,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1552536,
+      "date": "2026-11-23",
+      "time": "19:45",
+      "timestamp": 1795463100,
+      "home": "Nantes",
+      "away": "Grenoble",
+      "country": "France",
+      "league": "Ligue 2",
+      "league_id": 62,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1552539,
+      "date": "2026-11-23",
+      "time": "19:45",
+      "timestamp": 1795463100,
+      "home": "Sochaux",
+      "away": "Dunkerque",
+      "country": "France",
+      "league": "Ligue 2",
+      "league_id": 62,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1574792,
+      "date": "2026-11-23",
+      "time": "19:45",
+      "timestamp": 1795463100,
+      "home": "Orleans",
+      "away": "Thionville Lusitanos",
+      "country": "France",
+      "league": "Ligue 3",
+      "league_id": 63,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1588461,
+      "date": "2026-11-23",
+      "time": "19:45",
+      "timestamp": 1795463100,
+      "home": "Chelmsford City",
+      "away": "Maidstone Utd",
+      "country": "England",
+      "league": "National League - South",
+      "league_id": 51,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1608377,
+      "date": "2026-11-23",
+      "time": "19:45",
+      "timestamp": 1795463100,
+      "home": "Lecco",
+      "away": "Lumezzane",
+      "country": "Italy",
+      "league": "Serie C - Girone A",
+      "league_id": 138,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1557469,
+      "date": "2026-11-23",
+      "time": "20:00",
+      "timestamp": 1795464000,
+      "home": "Brentford",
+      "away": "Everton",
+      "country": "England",
+      "league": "Premier League",
+      "league_id": 39,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1570457,
+      "date": "2026-11-23",
+      "time": "20:00",
+      "timestamp": 1795464000,
+      "home": "Levante",
+      "away": "Elche",
+      "country": "Spain",
+      "league": "La Liga",
+      "league_id": 140,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1649567,
+      "date": "2026-11-23",
+      "time": "20:00",
+      "timestamp": 1795464000,
+      "home": "Gimnasia L.P.",
+      "away": "Newells Old Boys",
+      "country": "Argentina",
+      "league": "Liga Profesional Argentina",
+      "league_id": 128,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1598750,
+      "date": "2026-11-23",
+      "time": "21:00",
+      "timestamp": 1795467600,
+      "home": "Santa Clara U23",
+      "away": "Marítimo U23",
+      "country": "Portugal",
+      "league": "Liga Revelação U23",
+      "league_id": 701,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1600699,
+      "date": "2026-11-23",
+      "time": "21:00",
+      "timestamp": 1795467600,
+      "home": "Real San Joaquín",
+      "away": "Colina",
+      "country": "Chile",
+      "league": "Segunda División",
+      "league_id": 711,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1632062,
+      "date": "2026-11-23",
+      "time": "21:00",
+      "timestamp": 1795467600,
+      "home": "2 de Mayo",
+      "away": "Club Sp. San Lorenzo",
+      "country": "Paraguay",
+      "league": "Division Profesional - Clausura",
+      "league_id": 252,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1650518,
+      "date": "2026-11-23",
+      "time": "21:00",
+      "timestamp": 1795467600,
+      "home": "Funkbol",
+      "away": "Desimpedidos Goti",
+      "country": "Brazil",
+      "league": "Kings Cup",
+      "league_id": 1205,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1645549,
+      "date": "2026-11-23",
+      "time": "21:15",
+      "timestamp": 1795468500,
+      "home": "Universitario de Vinto",
+      "away": "Gualberto Villarroel SJ",
+      "country": "Bolivia",
+      "league": "Primera División",
+      "league_id": 344,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1650517,
+      "date": "2026-11-23",
+      "time": "22:00",
+      "timestamp": 1795471200,
+      "home": "Capim",
+      "away": "Furia",
+      "country": "Brazil",
+      "league": "Kings Cup",
+      "league_id": 1205,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1650169,
+      "date": "2026-11-23",
+      "time": "22:05",
+      "timestamp": 1795471500,
+      "home": "Tru-Juice",
+      "away": "Dunbeholden",
+      "country": "Jamaica",
+      "league": "Premier League",
+      "league_id": 322,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1492467,
+      "date": "2026-11-23",
+      "time": "22:30",
+      "timestamp": 1795473000,
+      "home": "Internacional",
+      "away": "Vitoria",
+      "country": "Brazil",
+      "league": "Serie A",
+      "league_id": 71,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1650507,
+      "date": "2026-11-23",
+      "time": "22:30",
+      "timestamp": 1795473000,
+      "home": "Albion FC",
+      "away": "Danubio",
+      "country": "Uruguay",
+      "league": "Primera División",
+      "league_id": 268,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1492463,
+      "date": "2026-11-23",
+      "time": "23:00",
+      "timestamp": 1795474800,
+      "home": "Botafogo",
+      "away": "Sao Paulo",
+      "country": "Brazil",
+      "league": "Serie A",
+      "league_id": 71,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1650015,
+      "date": "2026-11-23",
+      "time": "23:00",
+      "timestamp": 1795474800,
+      "home": "Grenades",
+      "away": "Potters Tigers",
+      "country": "Antigua-And-Barbuda",
+      "league": "Premier Division",
+      "league_id": 1048,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1650519,
+      "date": "2026-11-23",
+      "time": "23:00",
+      "timestamp": 1795474800,
+      "home": "Fluxo",
+      "away": "Dendele",
+      "country": "Brazil",
+      "league": "Kings Cup",
+      "league_id": 1205,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    },
+    {
+      "id": 1632064,
+      "date": "2026-11-23",
+      "time": "23:15",
+      "timestamp": 1795475700,
+      "home": "Nacional Asuncion",
+      "away": "Cerro Porteno",
+      "country": "Paraguay",
+      "league": "Division Profesional - Clausura",
+      "league_id": 252,
+      "status": "NS",
+      "isUpcoming": true,
+      "score": {
+        "home": null,
+        "away": null
+      }
+    }
+  ]
 }
